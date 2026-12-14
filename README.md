@@ -99,7 +99,7 @@ data-warehouse-project/
 
 ## 🌟 About Me
 
-Hi there! I'm **Pushpendra Singh**. I’m an professional and passionate engineer on a mission to do innovation and make evolution thorough my work..
+Hi there! I'm **Pushpendra Singh**. I’m an professional and passionate engineer on a mission to do innovation and make evolution in the world thorough my work..
 
 Let's stay in touch! Feel free to connect with me on the following platforms:
 
