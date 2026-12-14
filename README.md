@@ -73,7 +73,7 @@ Develop SQL-based analytics to deliver detailed insights into:
 
 These insights empower stakeholders with key business metrics, enabling strategic decision-making.  
 
-For more details, refer to [docs/requirements.md](docs/projects_requirements.pdf).
+For more details, refer to [docs/project_requirements.pdf](docs/project_requirements.pdf).
 
 ## 📂 Repository Structure
 ```
